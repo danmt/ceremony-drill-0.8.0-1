@@ -3,6 +3,10 @@
 Every released version has a section here. The next release's section is
 assembled from `changelog.d/` by the ceremony PR.
 
+## 0.8.1 — 2026-12-09
+
+- Ordinary work under the release label, shipping nothing (#313).
+
 ## 0.8.0 — 2026-12-09
 
 - A third fragment, proving the whole directory is consumed (#313).
